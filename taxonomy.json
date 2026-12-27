@@ -1,0 +1,23 @@
+{
+  "version":"2026-12-27", "status":"curated_reference_not_AI_training_set",
+  "taxa":[
+    {"genus":"Isotricha","family":"Isotrichidae","order":"Vestibuliferida","characters":"Ciliatura somática distribuída pelo corpo; verificar vestíbulo e aparelho nuclear.","source":"zapata2010"},
+    {"genus":"Dasytricha","family":"Isotrichidae","order":"Vestibuliferida","characters":"Ciliatura somática; identificação diferencial exige observação de estruturas celulares.","source":"rossi2013"},
+    {"genus":"Entodinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Uma zona ciliar adoral; placas esqueléticas ausentes; observar espinhos e macronúcleo.","source":"rossi2013"},
+    {"genus":"Diplodinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Duas zonas ciliares; placas esqueléticas ausentes na descrição comparativa de Zapata-Salas.","source":"zapata2010"},
+    {"genus":"Eremoplastron","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Avaliar placas, macronúcleo, vacúolos e zonas ciliares; não identificar só pelo contorno.","source":"rossi2013"},
+    {"genus":"Eudiplodinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Uma placa esquelética descrita em revisão morfológica.","source":"zapata2010"},
+    {"genus":"Metadinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Duas placas esqueléticas descritas em revisão morfológica.","source":"zapata2010"},
+    {"genus":"Epidinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Duas zonas ciliares; três placas descritas para E. caudatum; verificar espécie.","source":"zapata2010"},
+    {"genus":"Ophryoscolex","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Projeções posteriores e padrão ciliar; requer avaliação de estruturas diagnósticas.","source":"rossi2013"},
+    {"genus":"Polyplastron","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Cinco placas esqueléticas descritas em revisão morfológica.","source":"zapata2010"},
+    {"genus":"Elytroplastron","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Quatro placas esqueléticas descritas em revisão morfológica.","source":"zapata2010"},
+    {"genus":"Ostracodinium","family":"Ophryoscolecidae","order":"Entodiniomorphida","characters":"Identificação baseada em infraciliatura e morfometria, entre outros caracteres.","source":"rossi2013"}
+  ],
+  "references":[
+    {"id":"changana2024","title":"Identificação de protozoários ciliados do rúmen de caprinos domésticos com pastagem natural no distrito de Montepuez","authors":"Changana & da Silva","year":2024,"doi":"10.22407/1984-5693.2024.v16.p.e20241601","note":"7 amostras; 10 géneros; não generalizar prevalências."},
+    {"id":"zapata2010","title":"Estructuras de los protozoos ciliados ruminales relevantes para la caracterización morfológica","authors":"Zapata-Salas & Polanco-Echeverry","year":2010,"note":"Caracteres morfológicos; contagem de placas depende do táxon."},
+    {"id":"oliveira1989","title":"Observações sobre o comportamento de populações de protozoários ciliados do rúmen de caprinos","authors":"Oliveira, Nogueira Filho & Lucci","year":1989,"note":"Estudo longitudinal com 15 caprinos; não utilizar como referência universal de idade."},
+    {"id":"rossi2013","title":"Taxonomia, morfologia e filogenia molecular de protistas ciliados encontrados em ruminantes domésticos","authors":"Mariana Fonseca Rossi","year":2013,"note":"Dissertação UFJF; taxonomia integrativa, morfometria e infraciliatura."}
+  ]
+}
